@@ -1,0 +1,34 @@
+{
+  "agent_name": "Customer Onboarding Agent",
+  "agent_id": "697ce01c066158e77fde4b1e",
+  "test_message": "Hi, I want to open a new bank account",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-30T16:46:12.320871",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "message": "Welcome to our Neo Bank! I'm excited to help you open your account today. The process is simple and secure, taking around 5-10 minutes. We'll collect some basic personal information, verify your identity with a government-issued ID, and have you take a quick selfie for verification. Your privacy is important to us\u2014all your data is encrypted and handled in compliance with banking regulations. Ready to begin?",
+      "step": "greeting",
+      "validation": {
+        "is_valid": true,
+        "errors": [],
+        "field_errors": {}
+      },
+      "next_action": "Click 'Continue' or let me know to start providing your personal information.",
+      "progress": 0,
+      "data_collected": {
+        "has_personal_info": false,
+        "has_address": false,
+        "has_kyc_document": false,
+        "has_selfie": false
+      }
+    },
+    "metadata": {
+      "agent_name": "Customer Onboarding Agent",
+      "timestamp": "2024-06-09T18:55:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message\": \"Welcome to our Neo Bank! I'm excited to help you open your account today. The process is simple and secure, taking around 5-10 minutes. We'll collect some basic personal information, verify your identity with a government-issued ID, and have you take a quick selfie for verification. Your privacy is important to us\u2014all your data is encrypted and handled in compliance with banking regulations. Ready to begin?\",\n    \"step\": \"greeting\",\n    \"validation\": {\n      \"is_valid\": true,\n      \"errors\": [],\n      \"field_errors\": {}\n    },\n    \"next_action\": \"Click 'Continue' or let me know to start providing your personal information.\",\n    \"progress\": 0,\n    \"data_collected\": {\n      \"has_personal_info\": false,\n      \"has_address\": false,\n      \"has_kyc_document\": false,\n      \"has_selfie\": false\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Onboarding Agent\",\n    \"timestamp\": \"2024-06-09T18:55:00Z\"\n  }\n}"
+}
